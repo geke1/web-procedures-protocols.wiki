@@ -16,6 +16,6 @@
 
 * Change banner
 
-INFORMATION
+### INFORMATION
 
 * Add new information page
