@@ -1,7 +1,6 @@
 ### List of websites
 
 **ACS Corp**
-
 _http://acs-corp.com/_
 
 **ALCOLOCK**
