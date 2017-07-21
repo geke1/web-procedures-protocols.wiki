@@ -2,7 +2,7 @@
 
 1. Login to ALCOLOCK cpanel
 1. Scroll to databases and click on phpMyAdmin icon 
-1. Use left hand menu to navigate to specific ALCOLOCK website database (e.g. for Canada, it will be alconet_canadagis)
+1. Use left hand menu to navigate to specific ALCOLOCK website database (_e.g. for Canada, it will be alconet_canadagis_)
 1. Scroll down to newsletter table and click link to view
 1. Click export at the top
 1. Set export method as "Quick"
