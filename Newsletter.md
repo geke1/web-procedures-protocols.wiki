@@ -1,0 +1,10 @@
+### Monitor newsletter signups
+
+1. Login to ALCOLOCK cpanel
+1. Navigate to specific alcolock website databes (e.g. for Canada, it will be alconet_canadagis)
+1. Scroll down to newsletter table and click link to view
+1. Click export at the top
+1. Set export method as "Quick"
+1. Set format to "CSV"
+1. Click "Go" button
+1. Look in your downloads folder for the newsletter.csv file
