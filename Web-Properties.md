@@ -24,7 +24,7 @@ _http://alcolockfrance.fr/_
 _http://alcolock.com.br/_
 
 **ALCOLOCK Colombia**
-_http://alcolock.co_/
+_http://alcolock.co/_
 
 **ALCOLOCK UK**
 _http://alcolock.co.uk/_
@@ -61,5 +61,5 @@ _http://iltartufo.ca_
 **ALCOLOCK Dealer Portal**
 _http://alcolock.net/dealers_
 
-MyProgram
-http://alcolockonline.com/
+**MyProgram**
+_http://alcolockonline.com/_
