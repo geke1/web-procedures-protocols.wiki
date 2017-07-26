@@ -42,7 +42,7 @@
 1. Edit the Store Location module
 1. Click "Store location Panel" Map icon on top right to display list of locations
 1. Click the blue edit icon beside the location you wish to delete/close
-1. Click on the data table
+1. Click on the data tab
 1. Set Features option to disabled
 1. Set Status option to disabled
 1. Click the save icon on the top right
