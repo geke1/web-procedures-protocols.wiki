@@ -27,7 +27,7 @@
 
 ### Edit existing service center location
 
-1. Login to admin section (for USA, go to /compliance)
+1. Login to admin section (for USA, go to http://alcolockusa.com/compliance/admin)
 1. Navigate using left hand menu to Extension -> Modules
 1. Edit the Store Location module
 1. Click "Store location Panel" Map icon on top right to display list of locations
@@ -37,7 +37,7 @@
 
 ### Delete/close existing service center location
 
-1. Login to admin section (for USA, go to /compliance)
+1. Login to admin section (for USA, go to http://alcolockusa.com/compliance/admin)
 1. Navigate using left hand menu to Extension -> Modules
 1. Edit the Store Location module
 1. Click "Store location Panel" Map icon on top right to display list of locations
